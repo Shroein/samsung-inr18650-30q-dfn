@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# MATLAB / Simulink
+*.asv
+*.autosave
+*.slxc
+*.slx.r*
+slprj/
+*.mat
+*.mex*
+codegen/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Datasheet-derived data (Samsung SDI proprietary; not redistributed)
+data/datasheet_curves_clean.csv
+
+# Outputs that can contain datasheet curves
+results/*_repro.png
+thermal_fit_v2_results.json
+thermal_fit_v2_comparison.png
